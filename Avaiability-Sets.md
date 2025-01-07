@@ -1,7 +1,3 @@
-Below is a concise documentation-style page that explains Availability Sets, Fault Domains, and Update Domains in Azure. You can adapt this for your organization’s wiki, knowledge base, or internal documentation site.
-
----
-
 # Understanding Availability Sets, Fault Domains, and Update Domains in Azure
 
 Azure provides several high-availability features to ensure your virtual machines (VMs) remain up and running, even in cases of planned maintenance or unplanned outages. Two critical concepts that make this possible within an **Availability Set** are **Fault Domains** and **Update Domains**.
